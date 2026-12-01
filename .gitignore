@@ -1,0 +1,24 @@
+# Large data files - DO NOT PUSH TO GITHUB
+data/raw/
+data/processed/
+*.rds
+*.RData
+*.h5
+
+# R artifacts
+.Rhistory
+.RData
+.Rproj.user/
+*.Rproj
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Results (optional - keep small tables, ignore large ones)
+results/figures/*.png
+results/figures/*.pdf
+!results/figures/.gitkeep
+
+# Except keep these
+!results/tables/*.csv
