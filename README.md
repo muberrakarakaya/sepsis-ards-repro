@@ -427,8 +427,11 @@ If you use this code, please cite the original paper:
 
 ## License
 
-This reproduction is for educational purposes. Original data belongs to the
-GEO submitters.
+Code released under the [MIT License](LICENSE). Educational use of this
+reproduction is permitted without restriction.
+
+Original gene expression data retains submitter terms - see the individual
+GEO accessions (GSE32707, GSE28750, GSE185263) on NCBI.
 
 ## References
 

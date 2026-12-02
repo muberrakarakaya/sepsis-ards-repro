@@ -1,0 +1,51 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite both the original paper and this reproduction repository."
+title: "Sepsis-induced ARDS Reproduction: Bioinformatics and Machine Learning Pipeline"
+abstract: >-
+  Reproduction of Li et al. (2023) identifying macrophage-related biomarkers
+  (SGK1, DYSF, MSRB1) for sepsis-induced ARDS diagnosis using bioinformatics
+  and machine learning. Reproduces all main figures (1A-8D) and supplementary
+  figures (S1-S3) with documented methodological differences. Exact matches
+  achieved for DYSF AUC (0.721) and MSRB1 TF count (140 at p=5e-6).
+type: software
+authors:
+  - family-names: "Karakaya"
+    given-names: "Muberra"
+ORCID: 0009-0009-8933-6697
+
+version: 1.0.0
+date-released: "2026-12-02"
+license: "MIT"
+repository-code: "https://github.com/muberrakarakaya/sepsis-ards-repro"
+url: "https://github.com/muberrakarakaya/sepsis-ards-repro"
+keywords:
+  - sepsis
+  - acute respiratory distress syndrome
+  - ARDS
+  - macrophage
+  - bioinformatics
+  - machine learning
+  - gene expression
+  - WGCNA
+  - JASPAR
+  - transcription factor
+  - biomarker
+references:
+  - type: article
+    title: >-
+      Identification of macrophage-related genes in sepsis-induced ARDS using
+      bioinformatics and machine learning
+    authors:
+      - family-names: "Li"
+        given-names: "Qiuyue"
+      - family-names: "Zheng"
+        given-names: "Hongyu"
+      - family-names: "Chen"
+        given-names: "Bing"
+    doi: "10.1038/s41598-023-37162-5"
+    journal: "Scientific Reports"
+    volume: 13
+    issue: 1
+    start: 9876
+    year: 2023
+    url: "https://doi.org/10.1038/s41598-023-37162-5"
