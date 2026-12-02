@@ -43,103 +43,98 @@ show exact or near-exact agreement with the original paper, including
 ### Figure 1: Differential Expression and Enrichment
 
 ![Fig 1A](results/figures/Fig1A_Volcano_Sepsis_vs_Control.png)
-*Fig 1A: Volcano plot, Sepsis vs Control (601 DEGs)*
+*Fig 1A: Volcano plot of differentially expressed genes (DEGs) between Sepsis and Control groups. Red dots represent upregulated genes, blue dots represent downregulated genes, and grey dots are non-significant. Thresholds: |log2FC| > 1 and adjusted p-value < 0.05. Generated using R (limma, ggplot2). Total: 601 DEGs (paper: 489).*
 
 ![Fig 1B](results/figures/Fig1B_Volcano_ARDS_vs_Control.png)
-*Fig 1B: Volcano plot, ARDS vs Control (750 DEGs)*
+*Fig 1B: Volcano plot of DEGs between Sepsis-induced ARDS and Control groups. Red dots represent upregulated genes, blue dots represent downregulated genes. Total: 750 DEGs (paper: 493).*
 
 ![Fig 1C](results/figures/Fig1C_Venn_DEGs.png)
-*Fig 1C: Venn diagram, 438 common DEGs (paper: 325)*
+*Fig 1C: Venn diagram showing the intersection of DEGs from the Sepsis vs Control and ARDS vs Control comparisons. A total of 438 common DEGs were identified (paper: 325). Generated using R (VennDiagram).*
 
 ![Fig 1D GO Enrichment](results/figures/Fig1D_GO_Enrichment.png)
-*Fig 1D: GO enrichment analysis (BP/CC/MF). Top CC terms match paper exactly.*
+*Fig 1D: Gene Ontology (GO) enrichment analysis of the 438 common DEGs across Biological Process (BP), Cellular Component (CC), and Molecular Function (MF). Top CC terms (e.g., secretory granule lumen) match the paper exactly. Generated using R (clusterProfiler).*
 
 ![Fig 1E KEGG Enrichment](results/figures/Fig1E_KEGG_Enrichment.png)
-*Fig 1E: KEGG pathway enrichment. 5/5 top pathways match paper.*
+*Fig 1E: Kyoto Encyclopedia of Genes and Genomes (KEGG) pathway enrichment analysis. Top pathways such as Phagocytosis and Neutrophil extracellular trap formation highly match the original paper. Generated using R (clusterProfiler).*
 
 ### Figure 2: Immune Infiltration and WGCNA
 
-| | |
-|---|---|
-| ![Fig 2A](results/figures/Fig2A_Immune_Infiltration.png) | |
-| **Fig 2A**: ssGSEA immune cell infiltration - all 4 key immune cells (macrophage, monocyte, neutrophil, MDSC) elevated in disease groups | |
+![Fig 2A](results/figures/Fig2A_Immune_Infiltration.png)
+*Fig 2A: Boxplots showing the relative abundance of 28 immune cell types across Control, Sepsis, and Sepsis-induced ARDS groups using Single-sample Gene Set Enrichment Analysis (ssGSEA). All 4 key immune cells identified in the paper (Macrophage, Monocyte, Neutrophil, MDSC) show clearly elevated infiltration levels in the disease groups compared to controls. Generated using R (GSVA, ggplot2).*
 
-![Fig 2B Immune Cell Correlation](results/figures/Fig2B_Immune_Correlation.png)
-*Fig 2B: Immune cell correlation heatmap (Spearman).*
+![Fig 2B](results/figures/Fig2B_Immune_Correlation.png)
+*Fig 2B: Spearman correlation heatmap of the 28 infiltrating immune cell types. Red indicates positive correlation and blue indicates negative correlation. The strong correlations suggest a highly coordinated immune microenvironment during sepsis and ARDS progression. Generated using R (corrplot).*
 
-| | |
-|---|---|
-| ![Fig 2C](results/figures/Fig2C_Sample_Clustering.png) | ![Fig 2D](results/figures/Fig2D_SoftThreshold_Fit.png) |
-| **Fig 2C**: Sample clustering dendrogram | **Fig 2D**: Soft threshold selection (power=5) |
-| ![Fig 2E](results/figures/Fig2E_Mean_Connectivity.png) | ![Fig 2F](results/figures/Fig2F_Gene_Dendrogram.png) |
-| **Fig 2E**: Mean connectivity | **Fig 2F**: Gene dendrogram with module colors |
+![Fig 2C](results/figures/Fig2C_Sample_Clustering.png)
+*Fig 2C: WGCNA sample clustering dendrogram to detect and remove outliers prior to network construction.*
+
+![Fig 2D](results/figures/Fig2D_SoftThreshold_Fit.png)
+*Fig 2D: Scale-free topology fit index as a function of the soft-thresholding power. A soft threshold of power=5 was selected to define the adjacency matrix.*
+
+![Fig 2E](results/figures/Fig2E_Mean_Connectivity.png)
+*Fig 2E: Mean connectivity as a function of the soft-thresholding power.*
+
+![Fig 2F](results/figures/Fig2F_Gene_Dendrogram.png)
+*Fig 2F: Gene dendrogram obtained by average linkage hierarchical clustering based on topological overlap. Module colors are assigned below the tree. (15 modules detected vs 24 in the paper).*
 
 ### Figure 3: Module-Trait Relationships
 
 ![Fig 3A Module-Trait Heatmap](results/figures/Fig3A_Module_Trait_Heatmap.png)
-*Fig 3A: Module-trait correlation heatmap. Brown (r=0.798) and blue (r=-0.578) modules significantly correlated with macrophage score.*
+*Fig 3A: Module-trait correlation heatmap. Each row corresponds to a module eigengene, and each column to a clinical trait (ARDS, Sepsis, Macrophage score). The brown module (r=0.798) and blue module (r=-0.578) show significant positive and negative correlations with macrophage score, respectively.*
 
 ### Figure 4: Hub Gene Extraction and PPI Network
 
 ![Fig 4A](results/figures/Fig4A_Venn_WGCNA_DEG.png)
-*Fig 4A: Venn diagram, WGCNA hubs intersect DEGs (50 genes)*
+*Fig 4A: Venn diagram showing the intersection between WGCNA-derived macrophage-related genes and the 438 common DEGs. A total of 50 hub genes were extracted (paper: 48).*
 
 ![Fig 4B](results/figures/string_evidence_network_hires_50_nodes.png)
-*Fig 4B: STRING PPI network (high-resolution export). TYROBP (degree=20) and ITGB2 (degree=19) are top hubs, matching paper's #1 and #2.*
+*Fig 4B: STRING protein-protein interaction (PPI) network of the 50 hub genes. Visualization exported from the STRING database (high-resolution). TYROBP (degree=20) and ITGB2 (degree=19) are the top hub genes, perfectly matching the paper's #1 and #2 rankings.*
 
 ### Figure 5: Machine Learning Feature Selection
 
 ![Fig 5C](results/figures/Fig5C_RF_Error.png)
-*Fig 5C: Random Forest error vs trees*
+*Fig 5C: Random Forest error rate plotted against the number of trees, confirming the model's stability.*
 
 ![Fig 5D](results/figures/Fig5D_RF_Importance.png)
-*Fig 5D: RF variable importance*
+*Fig 5D: Random Forest feature importance (Mean Decrease Accuracy and Gini). The top 20 genes were selected for downstream analysis.*
 
 ![Fig 5E](results/figures/Fig5E_Venn_ML.png)
-*Fig 5E: Venn diagram, SVM-RFE intersect Random Forest*
+*Fig 5E: Venn diagram showing the intersection of genes identified by the SVM-RFE algorithm and the Random Forest model. Exactly 10 overlapping genes were identified. Generated using R (VennDiagram).*
 
 ### Figure 6: Individual ROC Curves
 
 ![Fig 6 ROC Curves](results/figures/Fig6_ROC_Individual.png)
-*Fig 6: Individual gene ROC curves. **DYSF AUC = 0.721 (exact paper match)**, SEPX1 AUC = 0.739 (paper: 0.740), SGK1 AUC = 0.830 (paper: 0.791).*
+*Fig 6: Receiver Operating Characteristic (ROC) curves for the 10 selected diagnostic marker genes. **DYSF AUC = 0.721 (exact paper match)**, SEPX1/MSRB1 AUC = 0.739 (paper: 0.740), SGK1 AUC = 0.830 (paper: 0.791).*
 
 ### Figure 7: Diagnostic Nomogram and Combined Model
 
-| | |
-|---|---|
-| ![Fig 7A](results/figures/Fig7A_Nomogram.png) | ![Fig 7B](results/figures/Fig7B_ROC_Model.png) |
-| **Fig 7A**: Diagnostic nomogram | **Fig 7B**: Combined model ROC (AUC = 0.894) |
+![Fig 7A](results/figures/Fig7A_Nomogram.png)
+*Fig 7A: A diagnostic nomogram constructed using the 3 key genes (SGK1, DYSF, MSRB1) for predicting sepsis-induced ARDS probability.*
+
+![Fig 7B](results/figures/Fig7B_ROC_Model.png)
+*Fig 7B: ROC curve for the combined 10-gene logistic regression model (AUC = 0.894). The combined model outperforms any single gene, including the paper's reported AUC of 0.809.*
 
 ### Figure 8: Transcription Factor Prediction
 
-| | |
-|---|---|
-| ![Fig 8A-C](results/figures/Fig8A-C_TF_counts.png) | ![Fig 8D](results/figures/Fig8D_TF_Network.png) |
-| **Fig 8A-C**: Top 20 TFs by binding-site count per gene | **Fig 8D**: TF-target network (top 15 TFs/gene, 43 nodes, 47 edges) |
+![Fig 8A-C](results/figures/Fig8A-C_TF_counts.png)
+*Fig 8A-C: Top 20 transcription factors (TFs) ranked by the number of binding sites within the 2 kb promoter regions of SGK1, DYSF, and MSRB1. Promoters were scanned against the JASPAR2024 CORE vertebrates non-redundant PFM set (2059 motifs) using motifmatchr at p < 1e-5. The final unique TF counts were SGK1=177, DYSF=179, MSRB1=167 (paper: 173/172/140).*
 
-*Fig 8: JASPAR2024 CORE vertebrates non-redundant PFM scan (2059 motifs),
-motifmatchr, p < 1e-5, bg = even, TSS +/- 2000 bp promoters.
-SGK1=177, DYSF=179, MSRB1=167 (paper: 173/172/140).
-MSRB1 matches exactly (140) at p=5e-6 - see
-`results/tables/Fig8_TF_pvalue_sweep.csv` for the full sweep.*
+![Fig 8D](results/figures/Fig8D_TF_Network.png)
+*Fig 8D: Transcription factor-target regulatory network for the 3 key diagnostic genes. Large red nodes represent the target genes (SGK1, DYSF, MSRB1), and orange nodes represent their top predicted regulatory TFs based on the JASPAR scan. Generated using R (igraph).*
+
 
 ### Supplementary Figures: GSVA Pathway Analysis
 
-| | |
-|---|---|
-| ![Fig S1](results/figures/FigS1_Pathway_Activity.png) | ![Fig S2](results/figures/FigS2_Pathway_Heatmap.png) |
-| **Suppl S1**: Pathway activity by group | **Suppl S2**: Pathway activity heatmap |
+![Fig S1](results/figures/FigS1_Pathway_Activity.png)
+*Suppl S1: Gene Set Variation Analysis (GSVA) boxplots showing the activity scores of 7 key KEGG pathways across Control, Sepsis, and ARDS groups. All 7 pathways show the exact expected direction reported in the paper: immune and inflammatory pathways (Cytokine-cytokine receptor, Toll-like receptor, JAK-STAT, NK cell cytotoxicity) are elevated, while metabolism and fibrosis pathways (TGF-beta, Arginine/proline, Tryptophan) are reduced in disease states.*
 
-*Suppl S1: All 7 key pathways show expected direction - immune pathways
-(cytokine, TLR, JAK-STAT) elevated; metabolism pathways (TGF-beta, arginine,
-tryptophan) reduced.*
+![Fig S2](results/figures/FigS2_Pathway_Heatmap.png)
+*Suppl S2: Heatmap of GSVA pathway activity across all individual samples. The columns represent samples clustered by group (green = Control, orange = Sepsis, red = ARDS), and rows represent the 19 selected KEGG pathways. The distinct block patterns visually confirm the divergence in immune and metabolic states between healthy controls and patients. Generated using R (pheatmap).*
 
 ### Supplementary Figure S3: miRNA Prediction
 
-*Supplemental table `results/tables/FigS3_miRNA_predictions.csv` contains
-predicted miRNAs for SGK1, DYSF and MSRB1 from miRWalk, RNA22, RNAInter,
-TargetMiner, TargetScan and miRDB databases. Shared miRNAs across databases
-are in `results/tables/miRNA_shared.csv`.*
+*Suppl S3: Predicted miRNAs for SGK1, DYSF and MSRB1 from six databases (miRWalk, RNA22, RNAInter, TargetMiner, TargetScan, miRDB). Data is stored in `results/tables/FigS3_miRNA_predictions.csv` and shared miRNAs across databases are in `results/tables/miRNA_shared.csv`.*
+
 
 ---
 
