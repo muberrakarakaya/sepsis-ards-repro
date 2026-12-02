@@ -15,13 +15,5 @@ data/processed/
 .DS_Store
 Thumbs.db
 
-# Results (optional - keep small tables, ignore large ones)
-results/figures/*.png
-results/figures/*.pdf
-!results/figures/.gitkeep
-
-# Except keep these
-!results/tables/*.csv
-
 # VennDiagram log files
 *.log
