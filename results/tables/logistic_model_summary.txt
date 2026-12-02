@@ -1,0 +1,24 @@
+Logistic Regression Model
+
+lrm(formula = f, data = df_model)
+
+                      Model Likelihood      Discrimination    Rank Discrim.    
+                            Ratio Test             Indexes          Indexes    
+Obs            65    LR chi2     36.50      R2       0.573    C       0.894    
+ 0             34    d.f.           10      R2(10,65)0.335    Dxy     0.787    
+ 1             31    P(> chi2) <0.0001    R2(10,48.6)0.420    gamma   0.787    
+max |deriv| 4e-06                           Brier    0.137    tau-a   0.399    
+
+          Coef    S.E.   Wald Z P(>|Z|)
+Intercept  1.3792 8.7970  0.16  0.8754 
+SGK1      -1.7316 0.7534 -2.30  0.0215 
+ID3       -1.8565 1.1406 -1.63  0.1036 
+FCER1G     0.2899 0.7341  0.39  0.6929 
+POLD2      2.8477 1.4367  1.98  0.0475 
+NR2F6     -0.3037 1.5675 -0.19  0.8464 
+GLIPR2    -1.2566 1.1924 -1.05  0.2919 
+RABGGTB    1.2351 1.1430  1.08  0.2799 
+AVPI1     -1.4405 1.2241 -1.18  0.2393 
+DYSF      -0.1308 0.8721 -0.15  0.8808 
+SEPX1      1.5875 1.3365  1.19  0.2349 
+
