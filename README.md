@@ -42,6 +42,8 @@ End-to-end reproduction of the bioinformatics and machine learning pipeline iden
 - [x] Figure 1C - Venn diagram
 - [x] Figure 1D - GO enrichment
 - [x] Figure 1E - KEGG enrichment (5/5 top pathways match)
+- [x] Figure 2A - Immune cell infiltration (ssGSEA, 27 cell types)
+- [x] Figure 2B - Immune cell correlation heatmap
 - [x] Figure 2C, 2D, 2E, 2F - WGCNA sample clustering, soft threshold, dendrogram
 - [x] Figure 3A - Module-trait heatmap
 - [x] Figure 4A - Venn diagram (WGCNA hubs  ARDS DEGs)
@@ -63,6 +65,13 @@ End-to-end reproduction of the bioinformatics and machine learning pipeline iden
 - Sepsis vs Control: 601 DEGs (paper: 489)
 - ARDS vs Control: 750 DEGs (paper: 493)
 - Common DEGs: 438 (paper: 325)
+
+### Immune Cell Infiltration (Figure 2A)
+All 4 paper-reported immune cells are elevated in disease groups:
+- Macrophage:   Control 0.243  ARDS 0.323
+- Monocyte:     Control 0.292  ARDS 0.480
+- Neutrophil:   Control 0.309  ARDS 0.465
+- MDSC:         Control 0.402  ARDS 0.488
 
 ### Enrichment
 - GO-CC: 5/5 top terms match (secretory granule lumen, vesicle lumen, etc.)
