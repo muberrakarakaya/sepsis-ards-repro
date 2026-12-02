@@ -42,12 +42,14 @@ show exact or near-exact agreement with the original paper, including
 
 ### Figure 1: Differential Expression and Enrichment
 
-| | |
-|---|---|
-| ![Fig 1A](results/figures/Fig1A_Volcano_Sepsis_vs_Control.png) | ![Fig 1B](results/figures/Fig1B_Volcano_ARDS_vs_Control.png) |
-| **Fig 1A**: Volcano plot, Sepsis vs Control (601 DEGs) | **Fig 1B**: Volcano plot, ARDS vs Control (750 DEGs) |
-| ![Fig 1C](results/figures/Fig1C_Venn_DEGs.png) | |
-| **Fig 1C**: Venn diagram, 438 common DEGs (paper: 325) | |
+![Fig 1A](results/figures/Fig1A_Volcano_Sepsis_vs_Control.png)
+*Fig 1A: Volcano plot, Sepsis vs Control (601 DEGs)*
+
+![Fig 1B](results/figures/Fig1B_Volcano_ARDS_vs_Control.png)
+*Fig 1B: Volcano plot, ARDS vs Control (750 DEGs)*
+
+![Fig 1C](results/figures/Fig1C_Venn_DEGs.png)
+*Fig 1C: Venn diagram, 438 common DEGs (paper: 325)*
 
 ![Fig 1D GO Enrichment](results/figures/Fig1D_GO_Enrichment.png)
 *Fig 1D: GO enrichment analysis (BP/CC/MF). Top CC terms match paper exactly.*
@@ -79,21 +81,22 @@ show exact or near-exact agreement with the original paper, including
 
 ### Figure 4: Hub Gene Extraction and PPI Network
 
-| | |
-|---|---|
-| ![Fig 4A](results/figures/Fig4A_Venn_WGCNA_DEG.png) | ![Fig 4B](results/figures/Fig4B_PPI_Network.png) |
-| **Fig 4A**: Venn diagram, WGCNA hubs intersect DEGs (50 genes) | **Fig 4B**: PPI network (32 nodes, 116 edges) |
+![Fig 4A](results/figures/Fig4A_Venn_WGCNA_DEG.png)
+*Fig 4A: Venn diagram, WGCNA hubs intersect DEGs (50 genes)*
 
-*Fig 4B: STRING PPI network. TYROBP (degree=20) and ITGB2 (degree=19) are top hubs, matching paper's #1 and #2.*
+![Fig 4B](results/figures/string_evidence_network_hires_50_nodes.png)
+*Fig 4B: STRING PPI network (high-resolution export). TYROBP (degree=20) and ITGB2 (degree=19) are top hubs, matching paper's #1 and #2.*
 
 ### Figure 5: Machine Learning Feature Selection
 
-| | |
-|---|---|
-| ![Fig 5A](results/figures/Fig5A_SVMRFE.png) | ![Fig 5C](results/figures/Fig5C_RF_Error.png) |
-| **Fig 5A**: SVM-RFE accuracy plot | **Fig 5C**: Random Forest error vs trees |
-| ![Fig 5D](results/figures/Fig5D_RF_Importance.png) | ![Fig 5E](results/figures/Fig5E_Venn_ML.png) |
-| **Fig 5D**: RF variable importance | **Fig 5E**: Venn diagram, SVM-RFE intersect RF |
+![Fig 5C](results/figures/Fig5C_RF_Error.png)
+*Fig 5C: Random Forest error vs trees*
+
+![Fig 5D](results/figures/Fig5D_RF_Importance.png)
+*Fig 5D: RF variable importance*
+
+![Fig 5E](results/figures/Fig5E_Venn_ML.png)
+*Fig 5E: Venn diagram, SVM-RFE intersect Random Forest*
 
 ### Figure 6: Individual ROC Curves
 
