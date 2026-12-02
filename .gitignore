@@ -22,3 +22,6 @@ results/figures/*.pdf
 
 # Except keep these
 !results/tables/*.csv
+
+# VennDiagram log files
+*.log
