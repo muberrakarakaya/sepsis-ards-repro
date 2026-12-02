@@ -52,6 +52,8 @@ End-to-end reproduction of the bioinformatics and machine learning pipeline iden
 - [x] Figure 6 - Individual ROC curves
 - [x] Figure 7A, 7B - Nomogram + combined model ROC
 - [x] Key gene validation across GSE28750 and GSE185263
+- [x] Supplementary Figure S1 - GSVA pathway activity (7/7 key pathways match direction)
+- [x] Supplementary Figure S2 - GSVA pathway heatmap
 
 ### Not Reproduced
 
@@ -65,13 +67,6 @@ End-to-end reproduction of the bioinformatics and machine learning pipeline iden
 - Sepsis vs Control: 601 DEGs (paper: 489)
 - ARDS vs Control: 750 DEGs (paper: 493)
 - Common DEGs: 438 (paper: 325)
-
-### Immune Cell Infiltration (Figure 2A)
-All 4 paper-reported immune cells are elevated in disease groups:
-- Macrophage:   Control 0.243  ARDS 0.323
-- Monocyte:     Control 0.292  ARDS 0.480
-- Neutrophil:   Control 0.309  ARDS 0.465
-- MDSC:         Control 0.402  ARDS 0.488
 
 ### Enrichment
 - GO-CC: 5/5 top terms match (secretory granule lumen, vesicle lumen, etc.)
@@ -89,6 +84,21 @@ All 4 paper-reported immune cells are elevated in disease groups:
 - **DYSF**: AUC = 0.721 (paper: **0.721  exact match**)
 - **MSRB1/SEPX1**: AUC = 0.739 (paper: 0.740)
 - **Combined 10-gene model**: AUC = 0.894 (paper: 0.809)
+
+### Immune Cell Infiltration (Figure 2A)
+All 4 paper-reported immune cells are elevated in disease groups:
+- Macrophage:   Control 0.243  ARDS 0.323
+- Monocyte:     Control 0.292  ARDS 0.480
+- Neutrophil:   Control 0.309  ARDS 0.465
+- MDSC:         Control 0.402  ARDS 0.488
+
+### GSVA Pathway Analysis (Supplements S1, S2)
+19 KEGG pathways analyzed (12 significant in Sepsis, 9 in ARDS):
+- **Elevated in disease**: Cytokine-cytokine receptor, TLR signaling,
+  JAK-STAT signaling, NK cell cytotoxicity
+- **Reduced in disease**: TGF-beta signaling, Arginine/proline metabolism,
+  Tryptophan metabolism
+- All 7 paper-reported key pathways show expected direction
 
 ## Key Gene Validation Across Datasets
 
